@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="verde_agua_custom">#66CDAA</color>
+    <color name="colorAceptar">#4CAF50</color> <!-- Verde similar a holo_green_dark -->
+    <color name="colorRechazar">#F44336</color> <!-- Rojo similar a holo_red_dark -->
+    <color name="colorFondo">#FFFFFF</color>
+</resources>
